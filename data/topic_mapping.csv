@@ -1,0 +1,31 @@
+﻿raw_topic_30,auto_topic_15,middle_topic_id,middle_topic_cn,middle_topic_ko,strategic_dimension,strategic_dimension_cn,strategic_dimension_original,dimension_assignment_rule,topic_secondary_hypothesis,topic_review_note,raw_n,middle_n
+0,3,M01,AI相关股市与科技行情,AI 관련 증시·시장,D2,产业经济与竞争,D2,MIDDLE_TOPIC_MAPPING,,审查一般金融行情的AI实质性,191,191
+1,1,M02,机器人与具身智能,로봇·피지컬 AI,D1,技术创新与应用,D1,MIDDLE_TOPIC_MAPPING,D3,包含中国/美国机器人与部分军事用途；不等同单一风险框架,191,355
+2,1,M03,自动驾驶与无人交通,자율주행·무인교통,D1,技术创新与应用,D1,MIDDLE_TOPIC_MAPPING,D3,保留交通事故、监管等潜在次级风险叙事,130,158
+3,0,M04,生成式AI与聊天机器人,생성형 AI·챗봇,D1,技术创新与应用,D1,MIDDLE_TOPIC_MAPPING,D3,美国AI产品及风险内容并存,129,129
+4,2,M05,AI芯片、供应链与出口管制,AI 반도체·수출통제,D2,产业经济与竞争,D2,MIDDLE_TOPIC_MAPPING,D4,保持原最终Topic 2整体，不再细分；可能含非AI半导体信息,74,202
+5,4,M06,DeepSeek隐私与使用限制,딥시크 정보보호·접근제한,D3,安全风险与社会治理,D3,MIDDLE_TOPIC_MAPPING,D4,与技术突破新闻分开,71,71
+6,1,M02,机器人与具身智能,로봇·피지컬 AI,D1,技术创新与应用,D1,MIDDLE_TOPIC_MAPPING,D3,包含中国/美国机器人与部分军事用途；不等同单一风险框架,69,355
+7,5,M07,AI终端与科技展会展示,AI 기기·기술전시,D1,技术创新与应用,D1,MIDDLE_TOPIC_MAPPING,D2,CES是展会举办地点，不等于美国报道对象,68,111
+8,7,M08,英伟达与韩国AI产业合作,엔비디아·한국 AI협력,D2,产业经济与竞争,D2,MIDDLE_TOPIC_MAPPING,D4,关注韩美企业关系，勿将合作等同报道立场,65,65
+9,6,M09,深度伪造与生成式欺诈,딥페이크·AI 사기,D3,安全风险与社会治理,D3,MIDDLE_TOPIC_MAPPING,,安全风险相对明确,65,65
+10,2,M05,AI芯片、供应链与出口管制,AI 반도체·수출통제,D2,产业经济与竞争,D2,MIDDLE_TOPIC_MAPPING,D4,保持原最终Topic 2整体，不再细分；可能含非AI半导体信息,61,202
+11,8,M02,机器人与具身智能,로봇·피지컬 AI,D1,技术创新与应用,D1,MIDDLE_TOPIC_MAPPING,D3,包含中国/美国机器人与部分军事用途；不等同单一风险框架,58,355
+12,9,M10,生成式影像与数字内容,AI 영상·디지털 콘텐츠,D1,技术创新与应用,D1,MIDDLE_TOPIC_MAPPING,D3,与生成式聊天应用保留区分,56,56
+13,0,M11,中美一般贸易与关税争端,미중 통상·관세,D0,其他／不确定,D0,BOUNDARY_RETAINED,D4,高优先级补证：部分新闻只有AI翻译工具或背景提及,50,50
+14,0,M12,军事AI、监控与国家安全,군사 AI·감시·안보,D3,安全风险与社会治理,D3,MIDDLE_TOPIC_MAPPING,D4,军事技术与风险呈现不可混为一谈,50,50
+15,0,M13,DeepSeek技术突破及中美竞争,딥시크 기술·미중 경쟁,D4,国际战略与科技秩序,D4,MIDDLE_TOPIC_MAPPING,D1,显著国别竞争议题，不能强行并入普通聊天机器人,48,48
+16,0,M14,AI就业替代与劳动市场,AI 고용·노동영향,D3,安全风险与社会治理,D3,MIDDLE_TOPIC_MAPPING,D2,部分经济意义作为次级主题,47,47
+17,0,M15,AI研发、人才与自主生态,AI 연구·인재·자주생태계,D1,技术创新与应用,D1,MIDDLE_TOPIC_MAPPING,D2,Topic 0内证据较强的小主题合并,44,82
+18,10,M07,AI终端与科技展会展示,AI 기기·기술전시,D1,技术创新与应用,D1,MIDDLE_TOPIC_MAPPING,D2,CES是展会举办地点，不等于美国报道对象,43,111
+19,0,M16,AI算力资源与企业合作,AI 연산자원·기업협력,D2,产业经济与竞争,D2,MIDDLE_TOPIC_MAPPING,D1,Sam Altman/GPU与投资合作；不强并能源政策,39,39
+20,0,M15,AI研发、人才与自主生态,AI 연구·인재·자주생태계,D1,技术创新与应用,D1,MIDDLE_TOPIC_MAPPING,D2,Topic 0内证据较强的小主题合并,38,82
+21,2,M05,AI芯片、供应链与出口管制,AI 반도체·수출통제,D2,产业经济与竞争,D2,MIDDLE_TOPIC_MAPPING,D4,保持原最终Topic 2整体，不再细分；可能含非AI半导体信息,38,202
+22,1,M02,机器人与具身智能,로봇·피지컬 AI,D1,技术创新与应用,D1,MIDDLE_TOPIC_MAPPING,D3,包含中国/美国机器人与部分军事用途；不等同单一风险框架,37,355
+23,11,M19,科技政商峰会与外交合作,기술정상회담·외교협력,D4,国际战略与科技秩序,D4,MIDDLE_TOPIC_MAPPING,D2,核查AI议题是否实质存在,36,36
+24,12,M20,马斯克与OpenAI资本事件,머스크·오픈AI 자본이슈,D2,产业经济与竞争,D2,MIDDLE_TOPIC_MAPPING,D1,包含虚拟币与一般人物报道，保留风险标识,35,35
+25,0,M17,AI产业政策与美国投资背景,AI 산업정책·미국 투자,D2,产业经济与竞争,D0,M17_TOPIC_LEVEL_TRANSFER,D2,原簇有外交、投资、科技混合内容，须逐条核查,30,30
+26,2,M05,AI芯片、供应链与出口管制,AI 반도체·수출통제,D2,产业经济与竞争,D2,MIDDLE_TOPIC_MAPPING,D4,保持原最终Topic 2整体，不再细分；可能含非AI半导体信息,29,202
+27,13,M03,自动驾驶与无人交通,자율주행·무인교통,D1,技术创新与应用,D1,MIDDLE_TOPIC_MAPPING,D3,保留交通事故、监管等潜在次级风险叙事,28,158
+28,14,M21,中国机器人吸尘器与隐私,중국 로봇청소기·정보보호,D3,安全风险与社会治理,D3,MIDDLE_TOPIC_MAPPING,D1,部分仅为家电市场新闻，须核查AI核心性,28,28
+29,0,M18,AI数据中心、能源及治理杂项,AI 데이터센터·에너지,D0,其他／不确定,D0,BOUNDARY_RETAINED,D2,原簇跨能源、专家警告、一般外交；暂不与M16合并,26,26

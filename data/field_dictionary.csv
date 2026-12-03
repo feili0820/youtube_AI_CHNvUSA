@@ -1,0 +1,69 @@
+﻿column,meaning
+doc_key,主键，媒体::YouTube视频ID
+media,官方发布媒体
+vid,YouTube视频ID
+published_date_kst,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+published_quarter,由KST日期派生的季度，如2024Q1
+human_country,人工国别：中国/美国/中美（互斥）
+raw_topic_30,BERTopic HDBSCAN原始主题（-1=离群）
+auto_topic_15,BERTopic nr_topics=auto 后主题（-1=离群）
+middle_topic_id,研究者人工汇总中层21主题；离群记录UNCLASSIFIED
+middle_topic_cn,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+middle_topic_ko,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+strategic_dimension,最后的D1/D2/D3/D4/D0互斥主战略议题领域
+strategic_dimension_cn,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+strategic_dimension_original,本轮修订前的战略领域标签（U表示原离群）
+dimension_assignment_rule,最终归属的可追溯规则
+dimension_detail_type,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+is_outlier_raw,1=原始BERTopic Topic=-1，仍未指定中层主题
+is_D0_boundary,1=中层M11/M18边界新闻；与-1的原因不同
+requires_targeted_content_check,1=存有内容核实/边界标记；不是自动排除依据
+topic_secondary_hypothesis,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+topic_review_note,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+membership_max_approx_auto15,既有Auto15模型近似最大成员概率；不等于21中层主题准确率
+published_month_kst,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+publishedAt,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+human_relevance,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+video_url,YouTube视频地址
+title_clean_v2,DeepClean v2.1清洗后标题
+body_clean_v2,DeepClean v2.1清洗后简介正文
+combined_text_v2,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+viewCount,当时抓取时点累计观看量（非固定观看窗口）
+commentCount,当时抓取时点累计评论数，缺失不填0
+likeCount,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+stats_collected_at_utc,视频统计量快照时间，UTC
+duration_seconds,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+total_eojeol_v2,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+body_eojeol_v2,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+title_eojeol_v2,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+selection_order,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+title_raw,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+title_stage1_clean,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+body_stage1_clean,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+duration_iso8601,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+duration_in_range,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+text_meets_min_eojeol,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+analysis_eligible,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+old_eligible_60_600_and_50,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+newly_included_vs_old,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+filter_fail_reason,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+program_or_live_review,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+news_unit_hint,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+caption_available,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+shorts_hint,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+article_url_hint,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+article_link_count,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+country_search_hint,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+source_has_monthly,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+source_has_half,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+old_prelim_relevance,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+old_prelim_country,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+old_prelim_reason,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+old_uncertainty,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+cleaning_profile_version,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+rule_version,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+deep_clean_version,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+cleaning_rules_v2,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+removal_count_v2,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+cleaning_review_warning,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
+video_metadata_source,来源DeepClean v2.1冻结语料原字段；不进行重新推断或修改
