@@ -1,0 +1,21 @@
+﻿模块/参数,版本/设置
+BERTopic,0.17.4
+sentence-transformers,5.7.0
+PyTorch,2.14.1+cu130
+scikit-learn,1.6.1
+umap-learn,0.5.12
+hdbscan,0.8.44
+kiwipiepy,0.24.1
+语义嵌入模型,BAAI/bge-m3
+嵌入批次大小,batch_size=16
+最大序列长度,max_seq_length=512
+UMAP邻居数,n_neighbors=15
+随机种子,random_state=42
+HDBSCAN最小簇,min_cluster_size=25
+HDBSCAN核心样本,min_samples=5
+韩语主题词表示,Kiwi形态素分析＋CountVectorizer/c-TF-IDF
+主题关键词数,top_n_words=10
+关键词表示增强,KeyBERTInspired
+软概率计算,calculate_probabilities=True
+自动主题压缩,nr_topics=auto / auto-reduce=True
+离群处理,保留Topic=-1
